@@ -156,6 +156,16 @@ While building this pipeline, the following real-world cloud engineering issues 
 - **CI/CD Verification:** Confirmed green GitHub Actions workflow runs uploading `index.html` and `style.css` automatically to S3 upon pushing to `main`.
 
 ---
+## Screenshots & Verification
+
+### 1. GitHub Actions CI/CD Pipeline (Success)
+![GitHub Actions Success](GitHub%20Actions%20%28Success%29.png)
+
+### 2. Amazon S3 Bucket Objects
+![Amazon S3 Bucket Objects](Amazon%20S3%20Bucket%20Objects.png)
+
+### 3. Live Static Website
+![Live Static Website](live%20website.png)
 
 ## Author
 
