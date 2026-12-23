@@ -152,7 +152,7 @@ While building this pipeline, the following real-world cloud engineering issues 
 ## Live Deployment & Verification
 
 - **GitHub Repository:** [https://github.com/harshyadav-alt/aws-devops-cicd-s3](https://github.com/harshyadav-alt/aws-devops-cicd-s3)
-- **Live S3 Website Endpoint:** `http://harsh-yadav-devops-cicd-2026.s3-website.ap-south-1.amazonaws.com` *(update if your bucket endpoint differs)*
+- **Live S3 Website Endpoint:** `(http://harsh-yadav-devops-cicd-2026.s3-website.ap-south-1.amazonaws.com/)` 
 - **CI/CD Verification:** Confirmed green GitHub Actions workflow runs uploading `index.html` and `style.css` automatically to S3 upon pushing to `main`.
 
 ---
