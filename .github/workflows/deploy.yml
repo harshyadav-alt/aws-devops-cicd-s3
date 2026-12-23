@@ -33,4 +33,3 @@ jobs:
             --exclude ".github/*" \
             --exclude "README.md" \
             --exclude "LEARNING_NOTES.md" \
-            --exclude "LINKEDIN_POST.txt"
