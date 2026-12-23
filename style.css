@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  padding: 24px; font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #101b35, #243b66); color: #172033;
+}
+.card {
+  width: min(620px, 100%); padding: 48px 36px; border-radius: 22px;
+  background: #fff; box-shadow: 0 20px 60px #0005; text-align: center;
+}
+.eyebrow { color: #e66b24; font-weight: 700; letter-spacing: 2px; }
+h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 16px 0; }
+.card > p:not(.eyebrow):not(.small) { color: #536078; line-height: 1.7; }
+.status { display: inline-block; margin: 20px 0; padding: 12px 18px; border-radius: 30px; background: #eaf8ef; color: #176b38; font-weight: 700; }
+.status span { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #1eaa55; margin-right: 8px; }
+.small { color: #7a8496; font-size: .9rem; }
